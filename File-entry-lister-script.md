@@ -45,3 +45,55 @@ if __name__ == '__main__':
 ```
 
 ## Argument handling
+
+For the program argument handling we'll use argparse.
+
+Add the necessary import:
+```
+import argparse
+```
+
+And to the Main function add code that sets:
+
+* the program description
+* a program argument named source
+
+```
+  argument_parser = argparse.ArgumentParser(description=(
+      'Lists file entries in a directory or storage media image.'))
+
+  argument_parser.add_argument(
+      'source', nargs='?', action='store', metavar='image.raw',
+      default=None, help=(
+          'path of the directory or filename of a storage media image '
+          'containing the file.'))
+
+  options = argument_parser.parse_args()
+
+  if not options.source:
+    print('Source value is missing.')
+    print('')
+    argument_parser.print_help()
+    print('')
+    return False
+```
+
+## Logging
+
+For notifying errors, warnings or debug information we'll use logging.
+
+Add the necessary import:
+```
+import logging
+```
+
+And to the Main function add code that sets:
+
+* the logging configuration
+
+```
+  logging.basicConfig(
+      level=logging.INFO, format='[%(levelname)s] %(message)s')
+```
+
+## The file entry lister class
