@@ -12,7 +12,7 @@ First let's start with the initial boiler plate:
 * the main function skeleton
 
 ```
-#!/usr/bin/python
+#!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """Script to recursively calculate a message digest hash for every file."""
 
