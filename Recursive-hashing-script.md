@@ -60,14 +60,14 @@ And to the Main function add code that sets:
 
 ```
   argument_parser = argparse.ArgumentParser(description=(
-      u'Calculates a message digest hash for every file in a directory or '
-      u'storage media image.'))
+      'Calculates a message digest hash for every file in a directory or '
+      'storage media image.'))
 
   argument_parser.add_argument(
-      u'source', nargs=u'?', action=u'store', metavar=u'image.raw',
+      'source', nargs='?', action='store', metavar='image.raw',
       default=None, help=(
-          u'path of the directory or filename of a storage media image '
-          u'containing the file.'))
+          'path of the directory or filename of a storage media image '
+          'containing the file.'))
 
   options = argument_parser.parse_args()
 
