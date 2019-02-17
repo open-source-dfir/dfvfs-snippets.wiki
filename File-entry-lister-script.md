@@ -12,7 +12,7 @@ First let's start with the initial boiler plate:
 * the main function skeleton
 
 ```
-#!/usr/bin/python
+#!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """Script to list file entries."""
 
