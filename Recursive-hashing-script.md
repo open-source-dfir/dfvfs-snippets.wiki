@@ -1,6 +1,6 @@
 # Recursive file hashing
 
-In this example we create a recursive file hashing script that can be pointed a directory or an image file.
+In this example we create a recursive file hashing script that can be pointed at a directory or an image file.
 
 ## Initial boiler plate
 
