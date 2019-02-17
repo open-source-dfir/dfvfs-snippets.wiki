@@ -8,9 +8,11 @@ Several a step-by-step examples are provided to create scripts that should work 
 
 * [recursive hashing script](https://github.com/open-source-dfir/dfvfs-snippets/wiki/Recursive-hashing-script)
 
+## Troubleshooting
+
 Some common troubleshooting tips that others have run into before you can be found [here](https://github.com/open-source-dfir/dfvfs-snippets/wiki/Troubleshooting).
 
-# References
+## References
 
 * dfVFS project [source](https://github.com/log2timeline/dfvfs)
 * dfVFS project [documentation](https://github.com/log2timeline/dfvfs/wiki)
