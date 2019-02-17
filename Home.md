@@ -8,7 +8,7 @@ Several a step-by-step examples are provided to create scripts that should work 
 
 * [recursive hashing script](https://github.com/open-source-dfir/dfvfs-snippets/wiki/Recursive-hashing-script)
 
-At bottom are some common troubleshooting tips that others have run into before you.
+Some common troubleshooting tips that others have run into before you can be found [here](https://github.com/open-source-dfir/dfvfs-snippets/wiki/Troubleshooting).
 
 # References
 
