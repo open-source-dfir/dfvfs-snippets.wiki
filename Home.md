@@ -8,7 +8,7 @@ This project is intended to give you an introduction into developing Python code
 
 Several a step-by-step examples are provided to create scripts that should work on both a directory or an image file.
 
-* file entry lister script
+* [file entry lister script](https://github.com/open-source-dfir/dfvfs-snippets/wiki/File-entry-lister-script)
 * [recursive hashing script](https://github.com/open-source-dfir/dfvfs-snippets/wiki/Recursive-hashing-script)
 
 ## Troubleshooting
