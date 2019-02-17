@@ -6,7 +6,7 @@ This project is intended to give you an introduction into developing Python code
 
 Several a step-by-step examples are provided to create scripts that should work on both a directory or an image file.
 
-* [recursive hashing script](
+* [recursive hashing script](https://github.com/open-source-dfir/dfvfs-snippets/wiki/Recursive-hashing-script)
 
 At bottom are some common troubleshooting tips that others have run into before you.
 
