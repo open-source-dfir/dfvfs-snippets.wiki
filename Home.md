@@ -4,6 +4,8 @@ The dfVFS-snippets, provides example scripts for various purposes that use the D
 
 This project is intended to give you an introduction into developing Python code using dfVFS. These pages assume you have at least a basic understanding of programming in Python.
 
+## Example scripts
+
 Several a step-by-step examples are provided to create scripts that should work on both a directory or an image file.
 
 * [recursive hashing script](https://github.com/open-source-dfir/dfvfs-snippets/wiki/Recursive-hashing-script)
